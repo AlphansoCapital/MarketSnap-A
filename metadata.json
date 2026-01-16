@@ -1,0 +1,7 @@
+{
+  "name": "MarketSnap AI",
+  "description": "An advanced AI-powered ecommerce background replacer that optimizes product photos for specific marketplace algorithms like Amazon, Shopify, and Instagram.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
